@@ -1,0 +1,91 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    background-color: skyblue;
+    color: white;
+    border-radius: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 5px;
+    padding-left: 30px;
+}
+li{
+    list-style: none;
+    padding-top: 10px;
+}
+li a{
+    text-decoration: none;
+     padding: 10px;
+    color: azure;
+    font-size: 20px;
+}
+nav ul{
+display: flex;
+}
+nav ul li a:hover{
+    color: blue;
+    text-decoration: underline
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+main{
+    padding: 40px 30px;
+}
+.contact-section{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.contact-info{
+    flex: 1;
+    min-width: 250px;
+}
+.contact-info{
+    color: black;
+    text-decoration: none;
+}
+.contact-form{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 300px;
+}
+.contact-form input,
+.contact-form textarea{
+    padding: 12px;
+    font-size: 16px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.contact-form button{
+    background-color: skyblue;
+    color: azure;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 6px;
+}
+.contact-form button:hover{
+    background-color: #520a9e;
+}
+footer{
+    background-color: skyblue ;
+    text-align: center;
+    justify-content: center;
+    height: 45px;
+    margin-top: 50px;
+    font-size: 20px;
+    color: azure;
+    border-radius: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+

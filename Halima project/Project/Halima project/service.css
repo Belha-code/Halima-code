@@ -1,0 +1,78 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    background-color: skyblue;
+    color: white;
+    border-radius: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 5px;
+    padding-left: 30px;
+}
+li{
+    list-style: none;
+    padding-top: 10px;
+}
+li a{
+    text-decoration: none;
+     padding: 10px;
+    color: azure;
+    font-size: 20px;
+}
+nav ul{
+display: flex;
+}
+nav ul li a:hover{
+    color: blue;
+    text-decoration: underline
+}
+body{
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: azure;
+}
+.services{
+    text-align: center;
+    padding: 50px 20px;
+}
+.services h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: rgb(58, 146, 180);
+}
+.service-container{
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 70px
+    max-width: 2000px;
+}
+.service-box{
+    background-color: aliceblue;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: azure;
+    transition: transform 0.2s;
+    width: 400px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    
+}
+.service-box:hover{
+    transform: translate(-5px);
+}
+.service-box h3{
+    color: skyblue;
+    margin-bottom: 20px;
+}
+footer{
+    background-color: skyblue ;
+    text-align: center;
+    justify-content: center;
+    height: 45px;
+    margin-top: 50px;
+    font-size: 20px;
+    color: azure;
+    border-radius: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
